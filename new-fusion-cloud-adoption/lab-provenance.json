@@ -1,0 +1,482 @@
+{
+  "labs": [
+    {
+      "id": 46,
+      "title": "Embedded and Generative AI in CX",
+      "source": "lab-1-sales-automation.md",
+      "next": 47,
+      "sourceSha256": "c2d9c2a41eab2caecff88a7596c530526c6686079dc878f857fc081e82649f53"
+    },
+    {
+      "id": 47,
+      "title": "Generative AI in HCM",
+      "source": "lab-2-hcm-give-feedback.md",
+      "next": 48,
+      "sourceSha256": "3ddb98d9b3ccf603a01aff32f9590d58054192395e026cd5561642565f277806"
+    }
+  ],
+  "assets": [
+    {
+      "source": "site/assets/images/exercise-1-1-step-01.png",
+      "path": "assets/labs/exercise-1-1-step-01.png",
+      "sha256": "cba9e5b2cec299e0c84f28a3f7e24f9be48f327cc0dc47da243ad38fd6627586"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-02.png",
+      "path": "assets/labs/exercise-1-1-step-02.png",
+      "sha256": "588373b209c5525c42e4516eb9654d4aa2c8f8962f17fecff95018cefa6ce6b8"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-03.png",
+      "path": "assets/labs/exercise-1-1-step-03.png",
+      "sha256": "bcefc84f6eccc543b42cc24ebb7a800b45db656d694ff2e3e26d18c48202ecac"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-04.png",
+      "path": "assets/labs/exercise-1-1-step-04.png",
+      "sha256": "ee634ec728a9bebc6eab31a546ed5df254ed15333db896e36e7cec169cc93fbd"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-05.png",
+      "path": "assets/labs/exercise-1-1-step-05.png",
+      "sha256": "234976e1d9ef06e06edb505f7cebec36bae598e74dc6b222f1a4b078fc1c2835"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-06.png",
+      "path": "assets/labs/exercise-1-1-step-06.png",
+      "sha256": "6c158d2a71111b0aff9e3eb85a555af7df436f8f7bdc318ef70f722cc04b6731"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-07.png",
+      "path": "assets/labs/exercise-1-1-step-07.png",
+      "sha256": "da7bf38df6e4d16adbd4e7a0ae7622ca66347c88d65af6ece6cdfb68dedf6177"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-08.png",
+      "path": "assets/labs/exercise-1-1-step-08.png",
+      "sha256": "a7cec021e3db1ab04f98c5df78dd1ba9efd91b2f25cae8ac3c0c7f65008b45fc"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-09.png",
+      "path": "assets/labs/exercise-1-1-step-09.png",
+      "sha256": "1f4bd31484d6a6d89923b2ee83b758103ee2a6397acc1d9af08d8440eb403bdc"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-10.png",
+      "path": "assets/labs/exercise-1-1-step-10.png",
+      "sha256": "254200849e77af371fb4f492a7a35ee1a5fcdaffe73d752ee38f96c076232773"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-11.png",
+      "path": "assets/labs/exercise-1-1-step-11.png",
+      "sha256": "902575cbca507888faa734caf503d50019ba0ddc1ec0cca29713e612d58ef631"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-12.png",
+      "path": "assets/labs/exercise-1-1-step-12.png",
+      "sha256": "cc73e03907ee1c24d014e551be2fc7f25d68188eac240252afe5123d7fe1e280"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-13.png",
+      "path": "assets/labs/exercise-1-1-step-13.png",
+      "sha256": "745e75553c6dcd8632b5847931365a9d2c4649be128afd487eda58dcf7861789"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-14.png",
+      "path": "assets/labs/exercise-1-1-step-14.png",
+      "sha256": "bef1bdae1519d473edf75b2cbf5c7bd42d6191f8d4fb10358f2a76266423a10f"
+    },
+    {
+      "source": "site/assets/images/exercise-1-1-step-15.png",
+      "path": "assets/labs/exercise-1-1-step-15.png",
+      "sha256": "eca4684dc6634e7e3cd9b81c04d0e71ad68bd692ebbcd48bd7515b880370ea97"
+    },
+    {
+      "source": "site/assets/images/exercise-1-2-FB-step-01.png",
+      "path": "assets/labs/exercise-1-2-FB-step-01.png",
+      "sha256": "d809ffd15f2229eb4e58336f0c0ca2f409882459c47633e4d7dab3432a430125"
+    },
+    {
+      "source": "site/assets/images/exercise-1-2-FB-step-02.png",
+      "path": "assets/labs/exercise-1-2-FB-step-02.png",
+      "sha256": "7b842429ae2f2c9e6c2595d5b1bb81d23a732339cc171fee0feebadb363ae0ba"
+    },
+    {
+      "source": "site/assets/images/exercise-1-2-FB-step-03.png",
+      "path": "assets/labs/exercise-1-2-FB-step-03.png",
+      "sha256": "c05e9b559e7a5b0d81d2b702154c90cfe3bc1a8bf3a9bbbf14737d6157c5d7fa"
+    },
+    {
+      "source": "site/assets/images/exercise-1-2-FB-step-04.png",
+      "path": "assets/labs/exercise-1-2-FB-step-04.png",
+      "sha256": "4c9b3a37c5c950ccdf1618b7ea04cb523586b3e351117bb971a77fb683711eb4"
+    },
+    {
+      "source": "site/assets/images/exercise-1-2-FB-step-05.png",
+      "path": "assets/labs/exercise-1-2-FB-step-05.png",
+      "sha256": "86b296b2b10fee4d3324d898f0c5a20c33f1b69dcc646da7c4d2d5b0d5e3b512"
+    },
+    {
+      "source": "site/assets/images/exercise-1-2-FB-step-06.png",
+      "path": "assets/labs/exercise-1-2-FB-step-06.png",
+      "sha256": "efa219f149d7e9f890c9f4457d41ae86c70fa2dbbe29bcb7d3ef9f37c4201564"
+    },
+    {
+      "source": "site/assets/images/exercise-1-2-FB-step-07.png",
+      "path": "assets/labs/exercise-1-2-FB-step-07.png",
+      "sha256": "6d5db7aab356ba5ee232395154983cb35472097018f4ebfb902a2e9bc46ed37b"
+    }
+  ],
+  "notes": "Acknowledgements omitted. All CX steps, including the commented Sales Command Center section, are included. Copy markers and separator comments are presentation markup; original instructional text is preserved.",
+  "supplementalPages": [
+    {
+      "id": 48,
+      "title": "Sourcing Command Center",
+      "path": "assets/labs/sourcing-command-center.png",
+      "source": "User-provided Screenshot 2026-10-23 at 11.27.36.png",
+      "sha256": "306708c5dcb8514a6c883ef3ede066eada863b7760cbf41020b514a481a6a139",
+      "benefitsSource": "User-supplied text",
+      "benefitsText": [
+        "Key benefits of Sourcing Command Center in Oracle Fusion Cloud Procurement:",
+        "Faster award decisions: AI recommendations help teams evaluate and award negotiations sooner.",
+        "Proactive risk detection: Flags urgent issues, such as low supplier participation and overdue awards.",
+        "Stronger supplier engagement: Enables quick supplier reminders and negotiation extensions.",
+        "Higher productivity: Teams can take recommended actions directly from one workspace.",
+        "Better visibility: Summarizes sourcing workload, negotiation status, and priorities.",
+        "Improved savings potential: Helps teams identify opportunities and make informed sourcing decisions."
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Project Delivery Assurance Workspace",
+      "path": "assets/labs/project-delivery-assurance-workspace.png",
+      "source": "User-provided Screenshot 2026-10-23 at 11.41.16.png",
+      "sha256": "5e31698b981f07cac9eb4ab7e4ffa075d47b5ff6f96ac2fae6d5ba2eac2f46af",
+      "benefitsSource": "User-supplied text",
+      "benefitsText": [
+        "Key benefits of Project Delivery Assurance Workspace in Oracle:",
+        "Earlier risk detection: AI agents continuously assess project plans and execution signals to anticipate delivery threats.",
+        "Faster recovery planning: Evaluates options across resources, scope, schedules, and dependencies.",
+        "Better financial visibility: Assesses financial exposure alongside delivery risks.",
+        "Clearer priorities: Surfaces project issues that need attention so teams can act sooner.",
+        "Stronger follow-through: Tracks whether recovery actions restore project progress.",
+        "Human oversight: Escalates tradeoffs requiring judgment to project leaders."
+      ]
+    }
+  ],
+  "documentPages": [
+    {
+      "id": 50,
+      "title": "Sales Command Center",
+      "sourceDocument": "Updated Prompts.docx",
+      "documentSha256": "2219798da7fc90af5c8d99acc52f2dab7671287b89524379a557c4ead563b43a",
+      "sourceVideo": "video17145987963.mp4",
+      "videoSha256": "e551f27607032ccac621f736c475bbfc51edc8e52f47a381e66289a24103a256",
+      "paragraphs": [
+        {
+          "index": 2,
+          "text": "Create a sales workspace that helps me identify which opportunities need attention first."
+        },
+        {
+          "index": 3,
+          "text": "Start with one section called “Priority Opportunities”, using any existing published workflow that is relevant."
+        },
+        {
+          "index": 4,
+          "text": "Show the workflow’s opportunity list and priority explanations when the application opens. Let me use Ask Oracle to explore these opportunities and understand recommended next steps."
+        },
+        {
+          "index": 5,
+          "text": "I want the app to be with 2 columns layout."
+        },
+        {
+          "index": 8,
+          "text": "Add a “Strategic Accounts” section below “Priority Opportunities” to help me identify which customer accounts deserve attention."
+        },
+        {
+          "index": 9,
+          "text": "Show up to five accounts with:"
+        },
+        {
+          "index": 10,
+          "text": "Account name."
+        },
+        {
+          "index": 11,
+          "text": "Key risks, growth opportunities, or approaching renewals, where information is available."
+        },
+        {
+          "index": 12,
+          "text": "A short explanation of why each account deserves attention."
+        },
+        {
+          "index": 13,
+          "text": "A suggested next step supported by the available information."
+        },
+        {
+          "index": 14,
+          "text": "Let me use Ask Oracle to explore these accounts, understand the recommendations, and prepare for customer conversations."
+        },
+        {
+          "index": 15,
+          "text": "Use actual available Sales data and clearly indicate missing information. Keep the experience informational, with business records unchanged and no emails sent."
+        },
+        {
+          "index": 16,
+          "text": "Keep the existing Priority Opportunities section working. Use English throughout and prepare the enhanced application for preview."
+        },
+        {
+          "index": 20,
+          "text": "Add a “Pre-Meeting Briefs” section type multicard  Priority Opportunities section, to help me prepare for for upcoming customer meetings."
+        },
+        {
+          "index": 21,
+          "text": "Show all her meetings scheduled within the next seven days, calculated from the current system time. Use actual Sales meeting data and the existing published meeting-preparation capability."
+        },
+        {
+          "index": 22,
+          "text": "When the application opens, show a card for each meeting with:"
+        },
+        {
+          "index": 23,
+          "text": "Meeting subject, date and time."
+        },
+        {
+          "index": 24,
+          "text": "Customer account and related opportunity, where available."
+        },
+        {
+          "index": 25,
+          "text": "Contacts, owner and location."
+        },
+        {
+          "index": 26,
+          "text": "A tailored preparation brief based on the meeting’s agenda and available information."
+        },
+        {
+          "index": 27,
+          "text": "Three suggested customer questions and three practical next steps."
+        },
+        {
+          "index": 28,
+          "text": "Keep all information directly visible using standard supported cards, without expandable controls or time-zone captions. Clearly identify missing information and distinguish no matching meetings from a retrieval problem."
+        },
+        {
+          "index": 29,
+          "text": "Let me use Ask Oracle to prepare for a specific meeting, explore the suggested questions, and draft a follow-up message for review."
+        },
+        {
+          "index": 30,
+          "text": "Keep the other sections working. Use English throughout, leave business records unchanged, and do not send emails."
+        },
+        {
+          "index": 31,
+          "text": "If there is any existing workflow  related to this that you can use, please use it."
+        }
+      ],
+      "figures": [
+        {
+          "path": "assets/labs/sales-command-center/build-workspace.png",
+          "timeSeconds": 15,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "c2a328ceb0f21e748a7bb8920260887a84909e94ab6e448103efa65b24898ba5",
+          "alt": "App builder with the initial Sales workspace prompt"
+        },
+        {
+          "path": "assets/labs/sales-command-center/priority-opportunities.png",
+          "timeSeconds": 135,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "fb865c02a24dac66bdedff2ba6827f16f6b1263c21dcfae4f895b4dfc2a0c4ca",
+          "alt": "Priority Opportunities preview"
+        },
+        {
+          "path": "assets/labs/sales-command-center/prompt-2-edit.png",
+          "timeSeconds": 137,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "8545acd09e003c58c2cf1a04273158291bb3f8c5a91a5b9b62f708857e361de0",
+          "alt": "Strategic Accounts: Edit button in the workspace preview",
+          "caption": "1. Click Edit."
+        },
+        {
+          "path": "assets/labs/sales-command-center/prompt-2-brain.png",
+          "timeSeconds": 141,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "dcc712b7bb315319033a908393ed67e4da23fcc2a846ce36d5e048ed0fc24df8",
+          "alt": "Strategic Accounts: brain icon in the app builder toolbar",
+          "caption": "2. Select the brain icon."
+        },
+        {
+          "path": "assets/labs/sales-command-center/prompt-2-enter.png",
+          "timeSeconds": 164,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "bed5fbc37940c4176ded2d9abdcc118cecc44096c6fe3912cad279477ea882ba",
+          "alt": "Strategic Accounts: Prompt 2 entered in Ask Oracle",
+          "caption": "3. Paste Prompt 2 and submit."
+        },
+        {
+          "path": "assets/labs/sales-command-center/strategic-accounts.png",
+          "timeSeconds": 248,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "238d9a187a3c0c8ef3f4371431a9dba5c40da6fab5ab50710f37943d6046e52c",
+          "alt": "Priority Opportunities and Strategic Accounts preview"
+        },
+        {
+          "path": "assets/labs/sales-command-center/prompt-3-edit.png",
+          "timeSeconds": 257,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "b670d292ecd2f67da6e3abc3af6e124d9b062bf21d5ec50fe397715f085d95ff",
+          "alt": "Pre-Meeting Briefs: Edit button in the workspace preview",
+          "caption": "1. Click Edit."
+        },
+        {
+          "path": "assets/labs/sales-command-center/prompt-3-brain.png",
+          "timeSeconds": 277,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "5736b679036772ac3177c6d3f9ff60f98b2fa71ba2609c1809b5f1daecf9ac69",
+          "alt": "Pre-Meeting Briefs: brain icon in the app builder toolbar",
+          "caption": "2. Select the brain icon."
+        },
+        {
+          "path": "assets/labs/sales-command-center/prompt-3-enter.png",
+          "timeSeconds": 285,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "3f43bf8b804ddf871804c96403c5126082e9a0dd43d8349b1ed223852f33d531",
+          "alt": "Pre-Meeting Briefs: Prompt 3 entered in Ask Oracle",
+          "caption": "3. Paste Prompt 3 and submit."
+        },
+        {
+          "path": "assets/labs/sales-command-center/pre-meeting-briefs.png",
+          "timeSeconds": 405,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "d04fafd109cd7958cb6b62ef80450e89c6106742be3dbc644b856f3b4a772bce",
+          "alt": "Sales workspace with Priority Opportunities, Strategic Accounts and Pre-Meeting Briefs"
+        },
+        {
+          "path": "assets/labs/sales-command-center/meeting-preparation.png",
+          "timeSeconds": 375,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "69b5eb0028c27ba7c5e854746cb4cec8f989baaf8880d2836642cd81263b1557",
+          "alt": "Meeting preparation cards with suggested questions and next steps"
+        }
+      ],
+      "notes": "The three numbered Word groups are displayed as copyable prompts; paragraph wording and source order are preserved. Word bullet formatting is represented with hyphens inside the code blocks. Video frames are cropped to application pixels, excluding the presenter tile, browser chrome and desktop taskbar. Prompts 2 and 3 include the video sequence for Edit, the brain icon, and prompt entry before their result screenshots."
+    }
+  ],
+  "optionalExercises": [
+    {
+      "id": 50,
+      "title": "Opportunity Profitability",
+      "optional": true,
+      "source": "User-supplied prompts",
+      "prompts": [
+        {
+          "id": "sales-prompt-4",
+          "text": "Do you have any idea for a section that could help with comparing profitability percentages, like an advisor for opportunity profitability?"
+        },
+        {
+          "id": "sales-prompt-4-agent",
+          "text": "Please search for a related agent that may be helpful for this"
+        }
+      ],
+      "sourceVideo": "video2165345100.mp4",
+      "videoSha256": "59d48ca82d73cc127076e482b81e89357507baaf242acf96e5fbb901522400ce",
+      "figures": [
+        {
+          "path": "assets/labs/sales-command-center/profitability-agent-request.png",
+          "timeSeconds": 33,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "7452c164f46cc408776d85bb21df21cfa6f0ef14f5401a9e5de5e9786bfa6b89",
+          "alt": "Ask Oracle asks which agent or workflow to use for Opportunity Profitability",
+          "caption": "The builder asks which agent or workflow to use."
+        },
+        {
+          "path": "assets/labs/sales-command-center/profitability-agent-found.png",
+          "timeSeconds": 84,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "79a87bca4b38bed433eb9951b2c1114b3c9b4e669ed5b00536a0f884d7ad3f65",
+          "alt": "Ask Oracle finds an Opportunity Profitability Advisor workflow",
+          "caption": "Ask Oracle finds a related Opportunity Profitability Advisor workflow."
+        },
+        {
+          "path": "assets/labs/sales-command-center/profitability-preview.png",
+          "timeSeconds": 136,
+          "crop": {
+            "x": 0,
+            "y": 126,
+            "width": 1920,
+            "height": 906
+          },
+          "sha256": "403c18d3ff137c81800be5435e6e70a1dea90d11dac970beb7506a0b099e0a7e",
+          "alt": "Sales Command Center preview with the Opportunity Profitability Advisor section",
+          "caption": "Preview of the Opportunity Profitability Advisor section."
+        }
+      ],
+      "notes": "Appended after the three Word-sourced prompts. Both supplied prompts are verbatim. Frames exclude the presenter tile, browser chrome and desktop taskbar using the same application crop as the earlier video."
+    }
+  ]
+}

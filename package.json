@@ -1,0 +1,10 @@
+{
+  "name": "oracle-ai-workshop.github.io",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
