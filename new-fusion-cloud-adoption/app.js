@@ -110,7 +110,7 @@ window.workshopReady = new Promise((resolve, reject) => require([
       });
     });
     document.getElementById('demo-environment-button').addEventListener('ojAction', () => {
-      copyStatus.textContent = '';
+      selectDemoTab(demoTabs[0]);
       demoDialog.showModal();
     });
     document.querySelectorAll('[data-copy-target]').forEach(button => button.addEventListener('ojAction', async () => {
