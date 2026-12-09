@@ -84,7 +84,7 @@ window.workshopReady = new Promise((resolve, reject) => require([
     });
     document.getElementById('close-image').addEventListener('ojAction', () => dialog.close());
     const copyStatus = document.getElementById('demo-copy-status');
-    const demoTabs = [...demoDialog.querySelectorAll('[role="tab"]')];
+    const demoTabs = [...demoDialog.querySelectorAll('[role="tab"]:not([hidden])')];
     function selectDemoTab(selected) {
       demoTabs.forEach(tab => {
         const active = tab === selected;
